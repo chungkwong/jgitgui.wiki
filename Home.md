@@ -3,6 +3,8 @@
 JGitGUI is a simple graphical client for git based on JGit(and do not rely on the offical git client).
 JGitGUI is currently available in chinese and english.
 
+![jgitgui](jgitgui.png)
+
 Pros
   - JGitGUI can run on both windows and *nix(including Mac OS X) since it is pure Java
   - It is quite small, about 3MB including all dependency except JRE
